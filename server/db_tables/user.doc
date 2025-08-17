@@ -1,0 +1,29 @@
+These details are only written for reference. Could be change in the future according to requirement
+Table name: usud 
+        stands for user user-details
+Table columns: 
+        usud_id: primary key
+        first_name: cittext
+        middle_name: cittext
+        last_name: cittext
+        age: number
+        mobileno: number
+        city: cittext
+        state: cittext
+        country: cittext
+        postcode: cittext
+
+
+CREATE TABLE usud (
+        usud_id INT PRIMARY KEY, 
+        first_name CITEXT,
+        middle_name CITEXT,
+        last_name CITEXT,
+        age INT,
+        mobileno VARCHAR(15),
+        city CITEXT,
+        state CITEXT,
+        country CITEXT,
+        postcode CITEXT
+        );
+

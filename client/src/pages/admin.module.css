@@ -1,0 +1,21 @@
+.container{
+        display: flex;
+        align-items:center;
+        justify-content: center;
+        background-color: #f1f1f1;
+        min-height: 500px;
+        width: 100%;
+}
+.content{
+        width: 100%;
+        display:flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+}
+.content input{
+        padding: 1rem;
+        width:80%;
+        display: flex;
+        margin-bottom: 1rem;
+}
