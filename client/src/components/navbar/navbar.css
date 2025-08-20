@@ -1,0 +1,7 @@
+.nav-container{
+}
+.nav-content{
+        display:flex;
+        justify-content:space-evenly;
+        cursor:pointer;
+}
